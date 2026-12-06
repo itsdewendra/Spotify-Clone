@@ -1,36 +1,64 @@
-# [Spotify Clone](https://devendrasuryavanshi.github.io/Spotify-Clone/)
-[![Visit the Site](https://img.shields.io/badge/Visit%20the%20Site-Here-brightgreen)](https://devendrasuryavanshi.github.io/Spotify-Clone/)
+# Spotify Clone
 
-This project is a simple web-based clone of the Spotify music streaming service. It is designed using HTML and CSS to replicate the user interface and functionality of Spotify.
+A responsive web-based UI clone of the Spotify desktop player built with semantic HTML5 and vanilla CSS3, replicating the dark-theme sidebar navigation, recommendation card grids, sticky header controls, and persistent bottom music playback bar.
+
+- **Live Deployment**: [https://itsdewendra.github.io/Spotify-Clone/](https://itsdewendra.github.io/Spotify-Clone/)
+- **Repository**: [https://github.com/itsdewendra/Spotify-Clone](https://github.com/itsdewendra/Spotify-Clone)
+
+## Table of Contents
+
+- [Overview](#overview)
+- [Features](#features)
+- [Technology Stack](#technology-stack)
+- [Project Structure](#project-structure)
+- [Screenshots](#screenshots)
+- [Local Preview](#local-preview)
 
 ## Overview
 
-This project provides a visual representation of a Spotify-like application, including a sidebar for navigation, a main content area for music recommendations, and a music player at the bottom of the page.
+This static frontend project focuses on layout fidelity and CSS responsiveness, organizing the viewport into a fixed navigation sidebar, scrollable content shelf, and pinned playback bar that adapt smoothly across desktop and smaller viewports using media queries.
 
-## HTML Structure
+## Features
 
-The HTML file is structured as follows:
+- **Navigation Sidebar**: Home, Search, and Your Library controls paired with playlist and podcast discovery callouts.
+- **Sticky Top Action Bar**: Navigation history arrows, Explore Premium / Install App controls, and profile avatar.
+- **Categorized Card Shelves**: Sections for Recently Played, Trending Now, and Popular Artists using local artwork stored under `Assets/`.
+- **Bottom Music Player**: Track metadata, playback control buttons, progress slider styling, and volume controls.
+- **Responsive Breakpoints**: CSS media queries in `styles.css` adapt card visibility and header actions across viewport widths.
 
-- The document starts with the `<!DOCTYPE html>` declaration and includes metadata and links to external resources.
-- The page is divided into a sidebar and a main content area.
-- The sidebar contains navigation links, icons, and sections for creating playlists and finding podcasts.
-- The main content area displays recommendations in various categories: recent plays, trending music, and best artists.
-- At the bottom of the page is a music player with song information and control buttons.
+## Technology Stack
 
-## CSS Styling
+| Layer | Technologies |
+| :--- | :--- |
+| Markup | HTML5 (`index.html`) |
+| Styling | Vanilla CSS3 (`styles.css`, Flexbox, Grid, Media Queries) |
+| Fonts and Icons | Google Fonts (`Montserrat`), Material Symbols Rounded, Font Awesome (`v6.4.0`) |
 
-The CSS file (`styles.css`) provides styling for the entire page.
+## Project Structure
 
-## Responsiveness
-
-The project is designed to be responsive, adapting to different screen sizes. It includes media queries that hide or modify certain elements as the screen size changes. For example, it hides certain cards and buttons on smaller screens to maintain a clean and functional design.
+```text
+Spotify-Clone/
+|-- index.html                          # Application layout and card shelves
+|-- styles.css                          # Dark theme styling and responsive rules
+|-- Assets/                             # Album covers, UI icons, and logo assets
+|-- Screenshot 2023-10-14 111426.png    # Overview screenshot
+`-- Screenshot 2023-10-14 111451.png    # Music player bar screenshot
+```
 
 ## Screenshots
 
-You can view screenshots of the project in action:
+### Desktop Overview
 
-- [Screenshot 1]![Alt text](<Screenshot 2023-10-14 111426.png>): Overview of the Spotify clone.
-- [Screenshot 2]![Alt text](<Screenshot 2023-10-14 111451.png>): Music player and control buttons.
+![Spotify Clone Overview](<./Screenshot 2023-10-14 111426.png>)
 
-Feel free to customize and modify the project as needed to suit your preferences and requirements.
-[🚀 Visit the Site](https://devendrasuryavanshi.github.io/Spotify-Clone/)
+### Music Player and Controls
+
+![Spotify Clone Music Player](<./Screenshot 2023-10-14 111451.png>)
+
+## Local Preview
+
+```bash
+git clone https://github.com/itsdewendra/Spotify-Clone.git
+cd Spotify-Clone
+npx serve .
+```
